@@ -1,0 +1,10 @@
+.env
+.venv/
+__pycache__/
+*.pyc
+postgres/data/
+dbt/logs/
+dbt/target/
+dbt/.user.yml
+airflow/logs/
+.vscode/
